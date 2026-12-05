@@ -3,7 +3,7 @@ MACOSX_SDK_VERSION:
 c_compiler:
 - clang
 c_compiler_version:
-- '21'
+- '22'
 c_stdlib:
 - macosx_deployment_target
 c_stdlib_version:
@@ -13,11 +13,11 @@ channel_sources:
 channel_targets:
 - conda-forge main
 is_abi3:
-- true
+- false
 is_python_min:
-- true
+- false
 macos_machine:
-- arm64-apple-darwin20.0.0
+- x86_64-apple-darwin13.4.0
 numpy:
 - '2'
 pin_run_as_build:
@@ -25,9 +25,9 @@ pin_run_as_build:
     min_pin: x.x
     max_pin: x.x
 python:
-- 3.11.* *_cpython
+- 3.14.* *_cp314t
 target_platform:
-- osx-arm64
+- osx-64
 zip_keys:
 - - python
   - is_python_min

@@ -24,7 +24,6 @@ Astropy project, into a standalone package. It contains the ERFA C source
 code as a git submodule. The wrapping is done with help of the Jinja2
 template engine.
 
-
 Current build status
 ====================
 
@@ -50,17 +49,17 @@ Current build status
         <table>
           <thead><tr><th>Variant</th><th>Status</th></tr></thead>
           <tbody><tr>
-              <td>osx_64_is_abi3falseis_python_minfalsepython3.14.____cp314t</td>
+              <td>osx_64_is_abi3falsepython3.14.____cp314t</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=9933&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/pyerfa-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_is_abi3falseis_python_minfalsepython3.14.____cp314t" alt="variant">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/pyerfa-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_is_abi3falsepython3.14.____cp314t" alt="variant">
                 </a>
               </td>
             </tr><tr>
-              <td>osx_64_is_abi3trueis_python_mintruepython3.11.____cpython</td>
+              <td>osx_64_is_abi3truepython3.11.____cpython</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=9933&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/pyerfa-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_is_abi3trueis_python_mintruepython3.11.____cpython" alt="variant">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/pyerfa-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_is_abi3truepython3.11.____cpython" alt="variant">
                 </a>
               </td>
             </tr>
