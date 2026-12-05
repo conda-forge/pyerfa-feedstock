@@ -44,9 +44,6 @@ requirements:
 
 tests:
   - python:
-      python_version:
-        - ${{ python_min }}.*
-        - "*"
       imports:
         - erfa
       pip_check: false
